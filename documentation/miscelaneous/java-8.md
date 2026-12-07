@@ -4,6 +4,11 @@ description: Java SE Development Kit 8 (JDK )
 
 # Java JDK 8
 
+These instructions install JDK 8 for projects that use that toolchain. The
+TotalCross 7.3.0 converter also accepts Java class files through Java 17; this
+does not add the Java SE 17 runtime or standard library to deployed apps. See
+the [7.3.0 migration guide](../releases/7.3.0-migration.md) for details.
+
 ## Introduction
 
 This guide will show you how to install **Java JDK 8** on **Windows**, **Mac OS X** and **Linux**.

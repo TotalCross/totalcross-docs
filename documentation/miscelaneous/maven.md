@@ -11,6 +11,8 @@ TotalCross uses Maven to automate compilation, being quick and easy to use.
 > _"Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model \(POM\), Maven can manage a project's build, reporting and documentation from a central piece of information."_
 
 This article targets users of Visual Studio Code and other IDEs that do not have Maven integration.
+For the 7.3.0 SDK dependency coordinate and release availability, see the
+[7.3.0 migration guide](../releases/7.3.0-migration.md).
 
 ## Guide
 

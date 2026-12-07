@@ -4,6 +4,10 @@ description: All notable changes to this project will be documented in this file
 
 # TotalCross Changelog
 
+For the current SDK candidate's upgrade guidance, see the
+[TotalCross 7.3.0 migration guide](documentation/releases/7.3.0-migration.md).
+This historical changelog records the 6.1.0 release below.
+
 ## 6.1.0 - July 2020
 
 Welcome to the July 2020 release \(version 6.1.0\). We hope you enjoy the updates in this version. The key highlights are:
