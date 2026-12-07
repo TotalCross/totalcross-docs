@@ -3,6 +3,7 @@
 * [TotalCross Overview](README.md)
 * [TotalCross Javadoc](totalcross-javadoc.md)
 * [TotalCross Changelog](totalcross-change-log.md)
+* [TotalCross 7.3.0 Migration Guide](documentation/releases/7.3.0-migration.md)
 * [Roadmap](roadmap.md)
 
 ## Documentation

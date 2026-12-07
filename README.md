@@ -8,17 +8,10 @@ description: >-
 
 TotalCross is an open source cross-platform SDK developed to bring speed to GUI creation for embedded devices. TotalCross has the development benefits from Java without the need of Java running on the device, as it uses its own bytecode and virtual machine \(TC bytecode and TCVM\), created specifically for performance enhancement. TotalCross runtime is currently at 5MB to bring mobile grade user experience even for low-end MPUs.
 
-TotalCross is compatible with:
-
-* **Android** 4.0.3 and above \(API level 15\);
-* **iOS** 8.0 and above;
-* **Windows** XP and above;
-* **Windows** CE;
-* **Linux** 32 and 64 bits;
-* **Linux ARM**
-  * Yocto \(ex: [Toradex Boards](https://www.toradex.com/)\)
-  * Angstron
-  * Debian \(ex: [Raspberry Pi](https://www.raspberrypi.org/)\)
+TotalCross supports cross-platform deployment. Minimum OS versions and native
+architectures depend on the SDK release and the runtimes included in that
+release's distribution. See the [7.3.0 migration guide](documentation/releases/7.3.0-migration.md)
+for the candidate Android, iOS, Windows, Linux, Linux ARM, and macOS requirements.
 
 {% hint style="success" %}
 Java was chosen as the development language for TotalCross because it is **one of the largest development communities in the world!** It is on the top three most popular languages, with over **9 million Java developers** worldwide.
